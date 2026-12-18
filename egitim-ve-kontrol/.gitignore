@@ -1,0 +1,14 @@
+*
+!*/
+!.gitignore
+!README.md
+!Sonuclari_Ac.cmd
+!/KUBFD/2026-12-18_v13_Nihai_5x3/2026-12-18_v13_Nihai_5x3_Deney.py
+!/KUBFD/2026-12-18_v13_Nihai_5x3/2026-12-18_v13_Nihai_5x3_Plan.json
+!/KUBFD/2026-12-18_v13_Nihai_5x3/2026-12-18_v13_Nihai_5x3_Protokol.txt
+!/KUBFD/2026-12-19_v20_Calisma_Arsivi/2026-12-19_v20_Calisma_Arsivi_Kontrol.py
+!/Bilimsel_Revizyon/Final_20261116/analiz.py
+!/Bilimsel_Revizyon/Final_20261116/deney_yenile.py
+!/Bilimsel_Revizyon/Final_20261116/requirements.txt
+.venv/
+.runtime/
